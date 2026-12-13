@@ -33,7 +33,8 @@
 
 
 ### Доказательства проверок:
-**1. Балансировщик доступен извне (проверка через check-host.net):**<img width="1440" height="900" alt="Снимок экрана 2026-12-13 в 15 33 47" src="https://github.com/user-attachments/assets/2b5c826b-f723-428c-8893-b94e09fc8672" />
+**1. Балансировщик доступен извне (проверка через check-host.net):**<img width="1440" height="900" alt="Снимок экрана 2026-12-13 в 15 33 58" src="https://github.com/user-attachments/assets/10334b1f-90e1-4f4c-a0f3-ec6e0013bcae" />
+
 
 **2. Чередование ответов от двух ВМ:**<img width="1440" height="900" alt="Снимок экрана 2026-12-13 в 15 33 47" src="https://github.com/user-attachments/assets/fd5711eb-2169-4dda-9ee5-f0ba31521cf3" />
 
